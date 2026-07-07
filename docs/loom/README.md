@@ -4,9 +4,9 @@ Flash is using the Loom workflow from `../loom` to move from discovery through r
 
 ## Current Status
 
-- **Current phase:** Phase 2 - Requirements
+- **Current phase:** Phase 3 - Architecture
 - **Owner:** John Hightshue
-- **Gate status:** Discovery approved; Requirements not started
+- **Gate status:** Requirements approved; Architecture not started
 - **Started:** 2026-07-06
 
 ## Phase Artifacts
@@ -26,4 +26,5 @@ Flash is using the Loom workflow from `../loom` to move from discovery through r
 - Phase docs live beside phase progress ledgers.
 - The root [PROGRESS](PROGRESS.md) file is the project cockpit.
 - Discovery may name a working shape, but Requirements owns committed scope.
+- Requirements is approved. Architecture is next and should choose the implementation design for the approved v1 prototype.
 - Phase gates close only when the owner explicitly approves them.
