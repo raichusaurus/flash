@@ -51,6 +51,12 @@
 |------|--------|-------|-----------|
 | None | Requirements complete | John | Start Architecture. |
 
+## Post-Approval Adjustments
+
+| Date | Adjustment | Impact | Owner |
+|------|------------|--------|-------|
+| 2026-07-13 | Added invite-only artist beta accounts and consent-based visibility to allowlisted seeker testers. | Architecture must support invitations, real artist-owned uploads, admin/tester provisioning, beta visibility, and separation between seeded test data and real beta content. Public signup remains out of scope. | John |
+
 ## Gate Status
 
 | Agent Recommendation | Owner Decision | Decision Date | Remaining Concerns |
