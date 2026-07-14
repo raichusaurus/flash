@@ -24,6 +24,10 @@ Build a bare-bones mobile-first prototype that lets a tattoo seeker browse nearb
 
 The same prototype should show how an artist would maintain their profile, portfolio, and flash listings, even if the first dataset is seeded by us rather than entered by real artists.
 
+### Post-Approval Beta Adjustment
+
+On 2026-07-13, the owner expanded the prototype path to support controlled artist beta testing. The initial public/demo dataset remains clearly fake, but invited real artists may claim beta accounts, manage their own profiles and content, and consent to visibility within an allowlisted seeker beta. Public self-service artist signup, broad public launch, and production-scale onboarding remain out of scope.
+
 ## User Requirements
 
 ### Tattoo Seeker
@@ -82,7 +86,7 @@ Seeded data must not imply that Flash has real artist coverage or that real artw
 
 | Field | Required | Notes |
 |-------|----------|-------|
-| Image | Yes | Must be fake/generated/test artwork. |
+| Image | Yes | Seeded images must be fake/generated/test artwork; invited beta artists may upload their own work. |
 | Title/name | Yes | Human-readable flash piece label. |
 | Price | Yes | Can be exact price or simple price display for v1. |
 | Style tags | Yes | Supports browsing and filtering. |
@@ -114,7 +118,7 @@ Seeded data must not imply that Flash has real artist coverage or that real artw
 
 ## Location Requirements
 
-Decision: v1 should include real map functionality covering the continental United States, populated only with clearly fake artists, listings, and artwork.
+Decision: v1 should include real map functionality covering the continental United States. The initial seeded map inventory contains only clearly fake artists, listings, and artwork; consented real beta content is visible only within the allowlisted beta experience.
 
 The map should support:
 
@@ -126,7 +130,7 @@ The map should support:
 - Enough seeded geographic spread to test national, regional, city, and neighborhood-level browsing.
 - Provider-backed map behavior, with Google Maps preferred for v1 unless Architecture finds a strong setup, cost, or developer-experience reason to choose another provider.
 
-The prototype should not imply real artist coverage in any market. Even though the map is real, all artist, studio, listing, artwork, contact, and social data remains fake/test data.
+The public demo should not imply real artist coverage in any market. Even though the map is real, its anonymous seeded artist, studio, listing, artwork, contact, and social data remains fake/test data. Real artist content is confined to the consent-controlled beta experience.
 
 ## Platform Requirements
 
@@ -167,7 +171,7 @@ The future native app should be able to reuse the same backend concepts:
 - Payments, deposits, or checkout.
 - Custom tattoo requests.
 - Treating general portfolio work as flash listing inventory.
-- Real artist onboarding.
+- Public self-service artist onboarding; invite-only artist beta onboarding is in scope.
 - Real shop or artist coverage claims.
 - Automated scraping or Instagram ingestion.
 - Production moderation, reporting, or trust enforcement.
@@ -186,6 +190,7 @@ The future native app should be able to reuse the same backend concepts:
 - Listing and profile data should be structured so Architecture can model the core entities cleanly.
 - The prototype should be easy to run locally and demo.
 - The implementation should avoid choices that block future real artist-created profiles and listings.
+- Real beta artist content must be distinguished from seeded test data and must not be published to seeker beta testers without the artist's explicit consent.
 
 ## Validation Requirements
 

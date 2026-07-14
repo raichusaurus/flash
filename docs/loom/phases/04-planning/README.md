@@ -1,5 +1,5 @@
 # Phase 4: Planning & Decomposition - Flash
 
-Planning & Decomposition has not started.
+Planning & Decomposition has not started. Architecture was approved by the owner on 2026-07-14, so this phase is ready to begin.
 
-This phase should begin only after Architecture is approved by the owner.
+Use the approved Requirements and Architecture artifacts to produce the ordered implementation plan and work breakdown.
